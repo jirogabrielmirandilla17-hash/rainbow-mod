@@ -20,6 +20,7 @@ jobs:
       - name: Build Mod
         run: |
           unzip RainbowSuperGear-Forge-1.20.1.zip -d unpacked_mod
+          chmod -R +x unpacked_mod/
           cd unpacked_mod/mod
           gradle build --no-daemon
 
